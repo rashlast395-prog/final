@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery — Culture And Traditions Of Ghana</title>
+    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-icon">
+                <img src="images/flag.jpg" alt="Ghana Flag" class="ghana-flag-img">
+            </div>
+            <p class="loader-text">Loading Ghanaian Culture...</p>
+        </div>
+    </div>
+    <div class="kente-bar"></div>
+    <nav id="navbar" class="navbar">
+        <div class="container">
+            <div class="nav-inner">
+                <a href="index.html" class="logo">
+                    <img src="images/DTI-removebg-preview.png" alt="Logo" class="nav-logo-img">
+                    <span class="logic">Culture and Traditions of Ghana</span>
+<img src="images/coat_of_arm-removebg-preview.png" alt="Coat of Arms" class="nav-logo-imge">
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="nation.html">The Nation</a>
+                    <div class="dropdown">
+                        <a href="people.html" class="dropbtn">People</a>
+                        <div class="dropdown-content">
+                            <a href="people.html">People & Languages</a>
+                            <a href="gallery.html">Photo Gallery</a>
+                            <a href="quiz.html">Cultural Quiz</a>
+                        </div>
+                    </div>
+                    <a href="traditions.html">Traditions</a>
+                    <a href="heritage.html">Heritage</a>
+                    <a href="patriotism.html">Patriotism</a>
+                    <a href="contact.html" class="nav-btn">Contact</a>
+                </div>
+                <button id="menuBtn" class="menu-btn" aria-label="Menu">
+                    <span class="iconify" data-icon="mdi:menu" id="menuIcon"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div id="menuOverlay" class="menu-overlay"></div>
+    <div id="mobileMenu" class="mobile-menu">
+        <div class="mobile-header">
+            <div class="mobile-logo">
+                <img src="images/DTI-removebg-preview.png" alt="Logo" class="nav-logo-img">
+                <span class="logo-text">Proudly Ghanaian</span>
+                <img src="images/coat_of_arm-removebg-preview.png" alt="Coat of Arms" class="nav-logo-img">
+            </div>
+            <button id="menuClose" class="close-btn" aria-label="Close">
+                <span class="iconify" data-icon="mdi:close"></span>
+            </button>
+        </div>
+        <div class="mobile-links">
+            <a href="index.html">Home</a>
+            <a href="nation.html">The Nation</a>
+            <a href="people.html">People & Languages</a>
+            <a href="gallery.html">Photo Gallery</a>
+            <a href="quiz.html">Cultural Quiz</a>
+            <a href="traditions.html">Traditions & Festivals</a>
+            <a href="heritage.html">Heritage & Daily Life</a>
+            <a href="patriotism.html">Patriotism & Pride</a>
+            <a href="contact.html">Contact</a>
+            <div class="kente-bar round"></div>
+            <p class="mobile-note">Understanding Ghana through culture, tradition, and love for nation.</p>
+        </div>
+    </div>
+
+    <section class="hero gallery-hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-circle c1"></div>
+        <div class="hero-circle c2"></div>
+        
+        <div class="hero-content">
+            <p class="tag tag-gold anim fu">Visual Journey</p>
+            <h1 class="hero-title anim fu d2">
+                Photo <em>Gallery</em>
+            </h1>
+            <p class="hero-desc anim fu d4">
+                Experience the vibrant colors, traditions, and rich heritage of Ghana through our curated collection of images.
+            </p>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-filters fade-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="festivals">Festivals</button>
+                <button class="filter-btn" data-filter="traditions">Traditions</button>
+                <button class="filter-btn" data-filter="heritage">Heritage</button>
+                <button class="filter-btn" data-filter="people">People</button>
+                <button class="filter-btn" data-filter="food">Food & Culture</button>
+                <button class="filter-btn slideshow-btn" id="startSlideshow">
+                    <span class="iconify" data-icon="mdi:play-circle"></span>
+                    Start Slideshow
+                </button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item fade-up" data-category="festivals" data-details="The Homowo Festival is celebrated by the Ga people of Ghana. The name literally means 'hunger protests' and commemorates the famine that plagued the Ga people during the colonial era. The festival features traditional drumming, dancing, and the preparation of special dishes like ketey and palm wine. It typically takes place in August and is a time for family reunions and cultural revitalization.">
+                    <img src="/images/Homowo.jpg" alt="Homowo Festival">
+                    <div class="gallery-overlay">
+                        <span class="iconify" data-icon="mdi:camera"></span>
+                        <h4>Homowo Festival</h4>
+                        <p>Ga people harvest festival</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up" data-category="festivals" data-details="The Hogbetsotso Festival is celebrated by the Anlo people of Ghana to commemorate their migration from Notsie in present-day Togo. The name means 'the day the boat arrived.' The festival features traditional performances, durbar of chiefs, and the showcasing of the Afla (sacred stool). It usually occurs in November and celebrates unity, peace, and the preservation of Anlo heritage.">
+                    <img src="/images/hogbetsotso-festival.jpg" alt="Hogbetsotso Festival">
+                    <div class="gallery-overlay">
+                        <span class="iconify" data-icon="mdi:camera"></span>
+                        <h4>Hogbetsotso Festival</h4>
+                        <p>Anlo festival of victory</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up" data-category="festivals" data-details="The Damba Festival, also called Damba or ntam, commemorates the birth of the Prophet Mohammed. Celebrated by the Dagomba and Mamprusi people of Northern Ghana, it features the famous Damba drumming and horse riding displays. The festival brings together people from all walks of life to celebrate Islamic heritage and traditional Dagbon culture.">
+                    <img src="/images/damba.jpg" alt="Damba Festival">
+                    <div class="gallery-overlay">
+                        <span class="iconify" data-icon="mdi:camera"></span>
+                        <h4>Damba Festival</h4>
+                        <p>Traditional naming ceremony</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up" data-category="festivals" data-details="Akwasidae is a royal festival celebrated by the Akan people, particularly the Asante, to honor the ancestors and the Golden Stool. It occurs every 42 days, alternating between Akwasidae (Sunday) and Adae (Wednesday). The festival features grand durbars of chiefs, traditional drumming, dancing, and the pouring of libations to honor the ancestors.">
+                    <img src="/images/akwasidae.jpg" alt="Akwasidae Festival">
+                    <div class="gallery-overlay">
+                        <span class="iconify" data-icon="mdi:camera"></span>
+                        <h4>Akwasidae</h4>
+                        <p>Royal Akan festival</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up" data-category="traditions" data-details="Kente is a traditional hand-woven cloth from Ghana, originating from the Akan people. Each pattern has symbolic meaning - for example, 'Adweneasa' represents supreme craftsmanship, while 'Sankofa' symbolizes learning from the past. Kente is reserved for important ceremonies and represents leadership, prestige, and cultural identity.">
+                    <img src="/images/kente.jpg" alt="Kente Weaving">
+                    <div class="gallery-overlay">
+                        <span class="iconify" data-icon="mdi:camera"></span>
+                        <h4>Kente Weaving</h4>
+                        <p>Supreme craftsmanship</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up" data-category="traditions" data-details="Libation is a sacred tradition in Ghana where water, alcoholic beverages, or sacred fluids are poured as an offering to ancestors and deities. The elder pourer calls upon the ancestors by their names, asking for their blessings and protection. This ritual is performed during ceremonies, festivals, and important family gatherings.">
+                    <img src="/images/libation.jpg" alt="Libation Ceremony">
+                    <div class="gallery-overlay">
+                        <span class="iconify" data-icon="mdi:camera"></span>
+                        <h4>Libation</h4>
+                        <p>Sacred tradition</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up" data-category="traditions" data-details="The Naming Ceremony (outdooring) is a Ghanaian tradition where a baby is formally introduced to the community, typically on the eighth day after birth. The ceremony involves prayers, naming the child based on the day they were born, and often includes the father's family presenting gifts. The child is presented to the ancestors through libation.">
+                    <img src="/images/naming.jpg" alt="Naming Ceremony">
+                    <div class="gallery-overlay">
+                        <span class="iconify" data-icon="mdi:camera"></span>
+                        <h4>Naming Ceremony</h4>
+                        <p>Child naming tradition</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up" data-category="traditions" data-details="The Smock, also called 'Fugu' or 'Dashiki', is a traditional loose-fitting shirt worn in Northern Ghana. Hand-woven from cotton, it features distinctive patterns that identify the wearer's tribe or clan. It is worn during special occasions and represents the rich textile heritage of the Northern regions.">
+                    <img src="/images/smock.jpg" alt="Smock Wearing">
+                    <div class="gallery-overlay">
+                        <span class="iconify" data-icon="mdi:camera"></span>
+                        <h4>Smock</h4>
+                        <p>Traditional attire</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up" data-category="heritage" data-details="The Independence Arch in Accra was built to commemorate Ghana's independence from colonial rule in 1957. Standing as a symbol of freedom and Pan-Africanism, it represents Ghana's position as the first sub-Saharan African country to gain independence. The arch is a central landmark in Accra and a powerful symbol of national pride.">
+                    <img src="/images/gate1.jpg" alt="Independence Arch">
+                    <div class="gallery-overlay">
+                        <span class="iconify" data-icon="mdi:camera"></span>
+                        <h4>Independence Arch</h4>
+                        <p>Freedom monument</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up" data-category="heritage" data-details="The National Festival of Arts and Culture (NAFAC) is Ghana's premier cultural festival held annually to showcase the nation's rich diverse heritage. It features traditional music, dance, crafts, and cuisine from all 16 regions. NAFAC brings together cultural performers, artists, and stakeholders to celebrate and preserve Ghanaian traditions.">
+                    <img src="/images/Culture-Entertainment-NAFAC-1.jpg" alt="NAFAC Cultural Center">
+                    <div class="gallery-overlay">
+                        <span class="iconify" data-icon="mdi:camera"></span>
+                        <h4>NAFAC</h4>
+                        <p>National Culture Center</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up" data-category="heritage" data-details="Traditional Ghanaian housing, particularly the compound house style, reflects the communal nature of Ghanaian society. These structures typically feature multiple rooms around a central courtyard, accommodating extended families. The architectural style varies by region - from the round huts of the north to the rectangular structures of the south.">
+                    <img src="/images/r.jpg" alt="Traditional Architecture">
+                    <div class="gallery-overlay">
+                        <span class="iconify" data-icon="mdi:camera"></span>
+                        <h4>Traditional Housing</h4>
+                        <p>Architectural heritage</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up" data-category="heritage" data-details="The Independence Arch in Accra was built to commemorate Ghana's independence from colonial rule in 1957. Standing as a symbol of freedom and Pan-Africanism, it represents Ghana's position as the first sub-Saharan African country to gain independence. The arch is a central landmark in Accra and a powerful symbol of national pride.">
+                    <img src="/images/Nkrumah.jpg" alt="Independence Arch">
+                    <div class="gallery-overlay">
+                        <span class="iconify" data-icon="mdi:camera"></span>
+                        <h4>Independence Arch</h4>
+                        <p>Freedom monument</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up" data-category="people" data-details="Traditional Ghanaian greetings are deeply rooted in respect and hierarchy. The Akan greet with 'Akwaaba' (welcome) while the Ga say 'Mawuli' (good morning). Greetings vary by time of day and social status. Bowing and handshakes are common, with the right hand always used. elders are greeted first as a sign of respect.">
+                    <img src="/images/greetings.jpg" alt="Traditional Greetings">
+                    <div class="gallery-overlay">
+                        <span class="iconify" data-icon="mdi:camera"></span>
+                        <h4>Traditional Greetings</h4>
+                        <p>Respect & honor</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up" data-category="people" data-details="The Agbadza dance originates from the Ewe people of Ghana and Togo. It is both a social dance and a sacred ritual performed during funerals and festivals. The dance involves rhythmic stepping, clapping, and drummer interactions. Agbadza represents unity and is performed to honor ancestors and celebrate community gatherings.">
+                    <img src="/images/agbadza-dance.jpg" alt="Agbadza Dance">
+                    <div class="gallery-overlay">
+                        <span class="iconify" data-icon="mdi:camera"></span>
+                        <h4>Agbadza Dance</h4>
+                        <p>Traditional performance</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up" data-category="people" data-details="Unity and peace are core values in Ghanaian society, symbolized by the Black Star and the nation's motto 'Freedom and Justice.' Ghana's peaceful elections and democratic stability have made it a beacon of peace in West Africa. Community gatherings and communal activities strengthen this bond of unity among diverse ethnic groups.">
+                    <img src="/images/handshake1.jpg" alt="Unity & Peace">
+                    <div class="gallery-overlay">
+                        <span class="iconify" data-icon="mdi:camera"></span>
+                        <h4>Unity</h4>
+                        <p>National cohesion</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up" data-category="people" data-details="The Ghanaian community is known for its strong communal bonds and togetherness. Activities like 'Nnoboa' (communal labor) bring people together for neighborhood projects. Extended families live close and support each other, demonstrating the importance of togetherness and shared responsibility in Ghanaian culture.">
+                    <img src="/images/class.jpg" alt="Community Gathering">
+                    <div class="gallery-overlay">
+                        <span class="iconify" data-icon="mdi:camera"></span>
+                        <h4>Community</h4>
+                        <p>Together as one</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up" data-category="food" data-details="Fufu is Ghana's national dish, made from cassava and plantain or cocoyam. It is pounded into a smooth, sticky consistency and served with soup (often light soup or palm nut soup). Eating fufu is a communal experience, with people sharing from the same bowl. It represents the heart of Ghanaian culinary tradition.">
+                    <img src="/images/fufu.jpg" alt="Fufu">
+                    <div class="gallery-overlay">
+                        <span class="iconify" data-icon="mdi:camera"></span>
+                        <h4>Fufu</h4>
+                        <p>Traditional dish</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up" data-category="food" data-details="Nnoboa is a traditional Ghanaian practice of communal labor where community members work together on projects like building, farming, or road repair. This tradition builds social cohesion and has been practiced for generations. It embodies the Ghanaian philosophy of ' ubuntu' - 'I am because we are.'">
+                    <img src="/images/communal labo.jpg" alt="Communal Labor">
+                    <div class="gallery-overlay">
+                        <span class="iconify" data-icon="mdi:camera"></span>
+                        <h4>Nnoboa</h4>
+                        <p>Communal labor</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close"><span class="iconify" data-icon="mdi:close"></span></button>
+        <button class="lightbox-nav lightbox-prev"><span class="iconify" data-icon="mdi:chevron-left"></span></button>
+        <button class="lightbox-nav lightbox-next"><span class="iconify" data-icon="mdi:chevron-right"></span></button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="">
+            <div class="lightbox-caption">
+                <h4 id="lightbox-title"></h4>
+                <p id="lightbox-desc"></p>
+                <div class="lightbox-details" id="lightbox-details"></div>
+            </div>
+        </div>
+        <button class="slideshow-control" id="toggleSlideshow">
+            <span class="iconify" data-icon="mdi:play-circle"></span>
+            <span>Slideshow</span>
+        </button>
+        <button class="slideshow-control audio-control" id="toggleAudio">
+            <span class="iconify" data-icon="mdi:volume-high"></span>
+            <span>Sound On</span>
+        </button>
+    </div>
+
+    <div class="kente-bar"></div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo">
+                        <span class="iconify" data-icon="twemoji:ghana-flag"></span>
+                        <span>Culture and Traditions of Ghana</span>
+                    </div>
+                    <p>A comprehensive exploration of Ghanaian patriotism through culture, tradition, and national identity.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Sections</h4>
+                    <a href="index.html">The Soul of Ghana</a>
+                    <a href="nation.html">Identity &amp; Unity</a>
+                    <a href="people.html">People &amp; Languages</a>
+                    <a href="traditions.html">Traditions &amp; Festivals</a>
+                    <a href="heritage.html">Heritage &amp; Daily Life</a>
+                    <a href="patriotism.html">Patriotism &amp; Pride</a>
+                    <a href="gallery.html">Photo Gallery</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-symbols">
+                    <h4>Contact Info</h4>
+                    <p><span class="iconify" data-icon="mdi:email"></span> <a href="mailto:rashlast395@gmail.com">abdulrashid@gmail.com</a></p>
+                    <p><span class="iconify" data-icon="mdi:whatsapp"></span> <a href="https://wa.me/233531529095" target="_blank">+233 531529095</a></p>
+                    <h4 style="margin-top: 1rem;">Cultural Symbols</h4>
+                    <p><a href="#">Gye Nyame</a> — Except God</p>
+                    <p><span class="gold-text">Sankofa</span> — Go back and fetch it</p>
+                    <p><span class="gold-text">Nnoboa</span> — Communal labour</p>
+                    <p><span class="gold-text">Adweneasa</span> — Supreme craftsmanship</p>
+                    <p><span class="gold-text">Fawohodie</span> — Independence</p>
+                </div>
+            </div>
+            <div class="kente-bar round"></div>
+            <div class="footer-bottom">
+                <p>Celebrating Ghanaian Culture &amp; Patriotism</p>
+                <p>Built with <span class="gold-text">♥</span> for the Motherland</p>
+            </div>
+        </div>
+    </footer>
+
+    <audio id="galleryAudio" src="images/gallery-music.mpeg" preload="auto" loop hidden></audio>
+    <script src="index.js"></script>
+</body>
+</html>

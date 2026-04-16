@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culture And Traditions Of Ghana — Cultural Quiz</title>
+    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-icon">
+                <img src="images/flag.jpg" alt="Ghana Flag" class="ghana-flag-img">
+            </div>
+            <p class="loader-text">Loading Ghanaian Culture...</p>
+        </div>
+    </div>
+    <div class="kente-bar"></div>
+    <nav id="navbar" class="navbar">
+        <div class="container">
+            <div class="nav-inner">
+                <a href="index.html" class="logo">
+                    <img src="images/DTI-removebg-preview.png" alt="Logo" class="nav-logo-img">
+                    <span class="logic">Culture and Traditions of Ghana</span>
+<img src="images/coat_of_arm-removebg-preview.png" alt="Coat of Arms" class="nav-logo-imge">
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="nation.html">The Nation</a>
+                    <div class="dropdown">
+                        <a href="people.html" class="dropbtn">People</a>
+                        <div class="dropdown-content">
+                            <a href="people.html">People & Languages</a>
+                            <a href="gallery.html">Photo Gallery</a>
+                            <a href="quiz.html" class="active">Cultural Quiz</a>
+                        </div>
+                    </div>
+                    <a href="traditions.html">Traditions</a>
+                    <a href="heritage.html">Heritage</a>
+                    <a href="patriotism.html">Patriotism</a>
+                    <a href="contact.html" class="nav-btn">Contact</a>
+                </div>
+                <button id="menuBtn" class="menu-btn" aria-label="Menu">
+                    <span class="iconify" data-icon="mdi:menu" id="menuIcon"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div id="menuOverlay" class="menu-overlay"></div>
+    <div id="mobileMenu" class="mobile-menu">
+        <div class="mobile-header">
+            <div class="mobile-logo">
+                <img src="images/DTI-removebg-preview.png" alt="Logo" class="nav-logo-img">
+                <span class="logo-text">Proudly Ghanaian</span>
+                <img src="images/coat_of_arm-removebg-preview.png" alt="Coat of Arms" class="nav-logo-img">
+            </div>
+            <button id="menuClose" class="close-btn" aria-label="Close">
+                <span class="iconify" data-icon="mdi:close"></span>
+            </button>
+        </div>
+        <div class="mobile-links">
+            <a href="index.html">Home</a>
+            <a href="nation.html">The Nation</a>
+            <a href="people.html">People & Languages</a>
+            <a href="gallery.html">Photo Gallery</a>
+            <a href="quiz.html" class="active">Cultural Quiz</a>
+            <a href="traditions.html">Traditions & Festivals</a>
+            <a href="heritage.html">Heritage & Daily Life</a>
+            <a href="patriotism.html">Patriotism & Pride</a>
+            <a href="contact.html">Contact</a>
+            <div class="kente-bar round"></div>
+            <p class="mobile-note">Understanding Ghana through culture, tradition, and love for nation.</p>
+        </div>
+    </div>
+
+    <section class="section bg-cream page-top">
+        <div class="container">
+            <div class="section-header obs fu">
+                <p class="tag">Test Your Knowledge</p>
+                <h2>Cultural <em>Quiz</em></h2>
+                <div class="gold-line center"></div>
+                <p class="section-desc">Challenge yourself with questions about Ghanaian culture, traditions, heritage, and the values that make us proud.</p>
+            </div>
+
+            <div class="quiz-container">
+                <div class="quiz-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <span class="progress-text" id="progressText">1/10</span>
+                </div>
+
+                <div id="quizQuestions">
+                    <div class="quiz-question active" data-question="1">
+                        <div class="question-number">Question 1 of 10</div>
+                        <div class="question-text">What do the colors of the Ghana flag represent?</div>
+                        <div class="options">
+                            <div class="option" data-value="wrong1">
+                                <span class="option-letter">A</span>
+                                <span class="option-text">Red = Peace, Gold = Unity, Green = Prosperity</span>
+                            </div>
+                            <div class="option" data-value="correct">
+                                <span class="option-letter">B</span>
+                                <span class="option-text">Red = Blood, Gold = Mineral Wealth, Green = Agriculture</span>
+                            </div>
+                            <div class="option" data-value="wrong2">
+                                <span class="option-letter">C</span>
+                                <span class="option-text">Red = Courage, Gold = Freedom, Green = Nature</span>
+                            </div>
+                            <div class="option" data-value="wrong3">
+                                <span class="option-letter">D</span>
+                                <span class="option-text">Red = Love, Gold = Hope, Green = Growth</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" data-question="2">
+                        <div class="question-number">Question 2 of 10</div>
+                        <div class="question-text">Who designed the Ghana flag?</div>
+                        <div class="options">
+                            <div class="option" data-value="wrong1">
+                                <span class="option-letter">A</span>
+                                <span class="option-text">Kwame Nkrumah</span>
+                            </div>
+                            <div class="option" data-value="wrong2">
+                                <span class="option-letter">B</span>
+                                <span class="option-text">J.B. Danquah</span>
+                            </div>
+                            <div class="option" data-value="correct">
+                                <span class="option-letter">C</span>
+                                <span class="option-text">Theodosia Okoh</span>
+                            </div>
+                            <div class="option" data-value="wrong3">
+                                <span class="option-letter">D</span>
+                                <span class="option-text">Edward Akufo-Addo</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" data-question="3">
+                        <div class="question-number">Question 3 of 10</div>
+                        <div class="question-text">What does "Oman dɔ" mean in Twi?</div>
+                        <div class="options">
+                            <div class="option" data-value="wrong1">
+                                <span class="option-letter">A</span>
+                                <span class="option-text">God is great</span>
+                            </div>
+                            <div class="option" data-value="wrong2">
+                                <span class="option-letter">B</span>
+                                <span class="option-text">One people</span>
+                            </div>
+                            <div class="option" data-value="wrong3">
+                                <span class="option-letter">C</span>
+                                <span class="option-text">Land of gold</span>
+                            </div>
+                            <div class="option" data-value="correct">
+                                <span class="option-letter">D</span>
+                                <span class="option-text">Love for the nation</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" data-question="4">
+                        <div class="question-number">Question 4 of 10</div>
+                        <div class="question-text">What is the Akwasidae festival?</div>
+                        <div class="options">
+                            <div class="option" data-value="wrong1">
+                                <span class="option-letter">A</span>
+                                <span class="option-text">A harvest celebration of the Ewe people</span>
+                            </div>
+                            <div class="option" data-value="wrong2">
+                                <span class="option-letter">B</span>
+                                <span class="option-text">A Islamic festival of the north</span>
+                            </div>
+                            <div class="option" data-value="correct">
+                                <span class="option-letter">C</span>
+                                <span class="option-text">A grand chieftaincy ceremony held every 42 days at Manhyia Palace</span>
+                            </div>
+                            <div class="option" data-value="wrong3">
+                                <span class="option-letter">D</span>
+                                <span class="option-text">A Ga traditional fishing festival</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" data-question="5">
+                        <div class="question-number">Question 5 of 10</div>
+                        <div class="question-text">What is the meaning of the Adinkra symbol "Sankofa"?</div>
+                        <div class="options">
+                            <div class="option" data-value="correct">
+                                <span class="option-letter">A</span>
+                                <span class="option-text">Go back and fetch it</span>
+                            </div>
+                            <div class="option" data-value="wrong1">
+                                <span class="option-letter">B</span>
+                                <span class="option-text">Except God</span>
+                            </div>
+                            <div class="option" data-value="wrong2">
+                                <span class="option-letter">C</span>
+                                <span class="option-text">Supreme craftsmanship</span>
+                            </div>
+                            <div class="option" data-value="wrong3">
+                                <span class="option-letter">D</span>
+                                <span class="option-text">Independence</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" data-question="6">
+                        <div class="question-number">Question 6 of 10</div>
+                        <div class="question-text">How many ethnic groups does Ghana have?</div>
+                        <div class="options">
+                            <div class="option" data-value="wrong1">
+                                <span class="option-letter">A</span>
+                                <span class="option-text">About 20</span>
+                            </div>
+                            <div class="option" data-value="wrong2">
+                                <span class="option-letter">B</span>
+                                <span class="option-text">About 50</span>
+                            </div>
+                            <div class="option" data-value="correct">
+                                <span class="option-letter">C</span>
+                                <span class="option-text">Over 70</span>
+                            </div>
+                            <div class="option" data-value="wrong3">
+                                <span class="option-letter">D</span>
+                                <span class="option-text">Over 100</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" data-question="7">
+                        <div class="question-number">Question 7 of 10</div>
+                        <div class="question-text">What is "Nnoboa" in Ghanaian tradition?</div>
+                        <div class="options">
+                            <div class="option" data-value="wrong1">
+                                <span class="option-letter">A</span>
+                                <span class="option-text">A famous Kente pattern</span>
+                            </div>
+                            <div class="option" data-value="wrong2">
+                                <span class="option-letter">B</span>
+                                <span class="option-text">A traditional dance</span>
+                            </div>
+                            <div class="option" data-value="wrong3">
+                                <span class="option-letter">C</span>
+                                <span class="option-text">A naming ceremony tradition</span>
+                            </div>
+                            <div class="option" data-value="correct">
+                                <span class="option-letter">D</span>
+                                <span class="option-text">Communal labour</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" data-question="8">
+                        <div class="question-number">Question 8 of 10</div>
+                        <div class="question-text">What does "Homowo" mean in Ga language?</div>
+                        <div class="options">
+                            <div class="option" data-value="wrong1">
+                                <span class="option-letter">A</span>
+                                <span class="option-text">Festival of drums</span>
+                            </div>
+                            <div class="option" data-value="correct">
+                                <span class="option-letter">B</span>
+                                <span class="option-text">Hooting at hunger</span>
+                            </div>
+                            <div class="option" data-value="wrong2">
+                                <span class="option-letter">C</span>
+                                <span class="option-text">Thanksgiving</span>
+                            </div>
+                            <div class="option" data-value="wrong3">
+                                <span class="option-letter">D</span>
+                                <span class="option-text">Sea celebration</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" data-question="9">
+                        <div class="question-number">Question 9 of 10</div>
+                        <div class="question-text">What is the "Sika Dwa Kofi" (Golden Stool)?</div>
+                        <div class="options">
+                            <div class="option" data-value="wrong1">
+                                <span class="option-letter">A</span>
+                                <span class="option-text">A traditional gold necklace</span>
+                            </div>
+                            <div class="option" data-value="wrong2">
+                                <span class="option-letter">B</span>
+                                <span class="option-text">The symbol of Ghanaian independence</span>
+                            </div>
+                            <div class="option" data-value="correct">
+                                <span class="option-letter">C</span>
+                                <span class="option-text">The sacred symbol of Asante unity</span>
+                            </div>
+                            <div class="option" data-value="wrong3">
+                                <span class="option-letter">D</span>
+                                <span class="option-text">A royal throne in Accra</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" data-question="10">
+                        <div class="question-number">Question 10 of 10</div>
+                        <div class="question-text">When did Ghana gain independence?</div>
+                        <div class="options">
+                            <div class="option" data-value="wrong1">
+                                <span class="option-letter">A</span>
+                                <span class="option-text">March 6, 1958</span>
+                            </div>
+                            <div class="option" data-value="wrong2">
+                                <span class="option-letter">B</span>
+                                <span class="option-text">July 1, 1960</span>
+                            </div>
+                            <div class="option" data-value="correct">
+                                <span class="option-letter">C</span>
+                                <span class="option-text">March 6, 1957</span>
+                            </div>
+                            <div class="option" data-value="wrong3">
+                                <span class="option-letter">D</span>
+                                <span class="option-text">August 1, 1956</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quiz-actions">
+                    <button class="quiz-btn quiz-btn-secondary" id="prevBtn" disabled>
+                        <span class="iconify" data-icon="mdi:arrow-left"></span>
+                        Previous
+                    </button>
+                    <button class="quiz-btn quiz-btn-primary" id="nextBtn" disabled>
+                        Next
+                        <span class="iconify" data-icon="mdi:arrow-right"></span>
+                    </button>
+                </div>
+
+                <div class="quiz-result" id="quizResult">
+                    <span class="result-icon">🏆</span>
+                    <div class="result-score">
+                        <span class="number" id="scoreNumber">0</span>
+                        <span class="label">Score</span>
+                    </div>
+                    <h3 class="result-title" id="resultTitle">Well Done!</h3>
+                    <p class="result-message" id="resultMessage">You have shown good knowledge of Ghanaian culture.</p>
+                    <div class="result-actions">
+                        <a href="people.html" class="quiz-btn quiz-btn-secondary">
+                            <span class="iconify" data-icon="mdi:book-open-variant"></span>
+                            Learn More
+                        </a>
+                        <button class="quiz-btn quiz-btn-primary" id="retryBtn">
+                            <span class="iconify" data-icon="mdi:refresh"></span>
+                            Try Again
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo">
+                        <span class="iconify" data-icon="twemoji:ghana-flag"></span>
+<span class="logic">Culture and Traditions of Ghana</span>
+                    </div>
+                    <p>A comprehensive exploration of Ghanaian patriotism through culture, tradition, and national identity.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Sections</h4>
+                    <a href="index.html">The Soul of Ghana</a>
+                    <a href="nation.html">Identity &amp; Unity</a>
+                    <a href="people.html">People &amp; Languages</a>
+                    <a href="traditions.html">Traditions &amp; Festivals</a>
+                    <a href="heritage.html">Heritage &amp; Daily Life</a>
+                    <a href="patriotism.html">Patriotism &amp; Pride</a>
+                </div>
+                <div class="footer-symbols">
+                    <h4>Contact Info</h4>
+                    <p><span class="iconify" data-icon="mdi:email"></span> <a href="mailto:rashlast395@gmail.com">rashlast395@gmail.com</a></p>
+                    <p><span class="iconify" data-icon="mdi:whatsapp"></span> <a href="https://wa.me/233531529095" target="_blank">+233 531529095</a></p>
+                    <h4 style="margin-top: 1rem;">Cultural Symbols</h4>
+                    <p><span class="gold-text">Gye Nyame</span> — Except God</p>
+                    <p><span class="gold-text">Sankofa</span> — Go back and fetch it</p>
+                    <p><span class="gold-text">Nnoboa</span> — Communal labour</p>
+                    <p><span class="gold-text">Adweneasa</span> — Supreme craftsmanship</p>
+                    <p><span class="gold-text">Fawohodie</span> — Independence</p>
+                </div>
+            </div>
+            <div class="kente-bar round"></div>
+            <div class="footer-bottom">
+                <p>Celebrating Ghanaian Culture &amp; Patriotism</p>
+                <p>Built with <span class="gold-text">♥</span> for the Motherland</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
